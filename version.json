@@ -1,8 +1,8 @@
 {
-  "latest_version": "1.0.0",
+  "latest_version": "1.0.1",
   "rules_revision": "2026.1",
-  "force_update": false,
-  "update_title": "Sri Lanka IRD Tax Rules Updated!",
-  "update_message": "ශ්‍රී ලංකා දේශීය ආදායම් දෙපාර්තමේන්තුවේ (IRD) නව බදු ප්‍රතිශත වෙනස් වී ඇති බැවින් කරුණාකර අලුත් Tax Wizard (.exe) අනුවාදය බාගත කරන්න.",
+  "force_update": true,
+  "update_title": "Tax Wizard v1.0.1 Available!",
+  "update_message": "No-Save Privacy Marquee සහ නව යාවත්කාලීන කිරීම් සහිත Tax Wizard v1.0.1 (.exe) අනුවාදය නිකුත් කර ඇත. කරුණාකර අලුත් .exe ගොනුව Download කරගන්න.",
   "download_url": "https://github.com/nagpchinthaka/tax-wizard-updates/releases/latest"
 }
